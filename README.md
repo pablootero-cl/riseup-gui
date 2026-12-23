@@ -65,9 +65,13 @@ Riseup.net ofrece una VPN **gratuita y anónima** (no pide ni correo ni contrase
 * **Windows (binario cruzado):** ejecutable `riseup-gui.exe`; requiere **OpenVPN Community** instalado (el diagnóstico detecta `openvpn.exe` y curl) y elevación por UAC.
 * **Datos compartidos:** la app usa la carpeta `~/riseup` (Linux) o `%APPDATA%\riseup` (Windows) para certificados, log e idioma; es la misma que usa el script `riseup.sh`.
 
-### Compilación y uso
+### Descarga, compilación y uso
 
-* **Linux:**
+* **Descarga (Releases):** [Descargar desde GitHub Releases](https://github.com/pablootero-cl/riseup-gui/releases)
+  * **Linux:** `riseup-gui-linux-x86_64.zip`
+  * **Windows:** `riseup-gui-windows-x86_64.zip`
+
+* **Compilación en Linux:**
 
 ```bash
 cargo build --release
@@ -162,9 +166,13 @@ Riseup.net offers a **free and anonymous** VPN (no email or password required), 
 * **Windows (cross-built binary):** `riseup-gui.exe` executable; requires **OpenVPN Community** installed (the diagnostic detects `openvpn.exe` and curl) and UAC elevation.
 * **Shared data:** the app uses the `~/riseup` folder (Linux) or `%APPDATA%\riseup` (Windows) for certificates, log and language; the same one used by the `riseup.sh` script.
 
-### Build & usage
+### Download, build, and usage
 
-* **Linux:**
+* **Download (Releases):** [Download from GitHub Releases](https://github.com/pablootero-cl/riseup-gui/releases)
+  * **Linux:** `riseup-gui-linux-x86_64.zip`
+  * **Windows:** `riseup-gui-windows-x86_64.zip`
+
+* **Build on Linux:**
 
 ```bash
 cargo build --release
